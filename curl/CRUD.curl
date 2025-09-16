@@ -1,0 +1,19 @@
+===== Get users =====
+curl --location 'http://localhost:5555/api/users' \
+--header 'Content-Type: application/json'
+
+===== Get user by ID =====
+curl --location 'http://localhost:5555/api/users/2' \
+--header 'Content-Type: application/json'
+
+===== Add user =====
+curl --location 'http://localhost:5555/api/users' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "username": "Alice Wong",
+    "email": "alice.wong@gmail.com"
+}'
+
+===== Delete user by ID =====
+curl --location --request DELETE 'http://localhost:5555/api/users/2' \
+--header 'Content-Type: application/json'
